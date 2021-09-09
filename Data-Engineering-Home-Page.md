@@ -17,9 +17,11 @@ _Any time scientists disagree, it’s because we have insufficient data. Then we
 
 ## Databases
 
-Most production systems, data will be stored in relational databases. Most proprietary
+**Most production systems,** data will be stored in relational databases. Most proprietary
 solutions will use either Oracle or Microsoft SQL Server, while open source solutions
-tend to use MySQL or PostgreSQL. For data warehousing Amazon Redshift, Google
+tend to use MySQL or PostgreSQL. 
+
+**For data warehousing**, Amazon Redshift, Google
 BigQuery, Apache Cassandra, and other NoSQL databases, such as Elasticsearch deviate
 from the traditional rows of relational databases and store data in a columnar format.
 
