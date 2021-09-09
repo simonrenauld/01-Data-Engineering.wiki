@@ -24,3 +24,10 @@ BigQuery, Apache Cassandra, and other NoSQL databases, such as Elasticsearch dev
 from the traditional rows of relational databases and store data in a columnar format.
 
 
+## Data Processing engines
+
+Data processing engines allow  to transform data whether it is in batches
+or streams. These engines allow the parallel execution of transformation tasks. One of the
+most popular engine is Apache Spark. Apache Spark allows to writetransformations in Python, Java, and Scala.
+
+
