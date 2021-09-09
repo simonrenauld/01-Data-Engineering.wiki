@@ -26,8 +26,13 @@ from the traditional rows of relational databases and store data in a columnar f
 
 ## Data Processing engines
 
-Data processing engines allow  to transform data whether it is in batches
+Data processing engines allow to transform data whether it is in batches
 or streams. These engines allow the parallel execution of transformation tasks. One of the
-most popular engine is Apache Spark. Apache Spark allows to writetransformations in Python, Java, and Scala.
+most popular engine is Apache Spark. Apache Spark allows to write transformations in Python, Java, and Scala.
 
+Other popular process engines include Apache Storm, which utilizes spouts to read
+data and bolts to perform transformations. By connecting them, you build a processing
+pipeline. Apache Flink and Samza are more modern stream and batch processing
+frameworks that allow to process unbounded streams. An **unbounded stream** is data
+that comes in with no known end. Flink and Samza can be used with Apache Kafka.
 
