@@ -15,11 +15,12 @@ enterprise. The flow of data and the ease of the access becomes nearly as import
 
 _Any time scientists disagree, it’s because we have insufficient data. Then we can agree on what kind of data to get; we get the data; and the data solves the problem. Either I’m right, or you’re right, or we’re both wrong. And we move on. Neil deGrasse Tysong_
 
-# Databases
+## Databases
 
-## Production Databases Systems
-
-
-## Data Warehousing Database
+Most production systems, data will be stored in relational databases. Most proprietary
+solutions will use either Oracle or Microsoft SQL Server, while open source solutions
+tend to use MySQL or PostgreSQL. For data warehousing Amazon Redshift, Google
+BigQuery, Apache Cassandra, and other NoSQL databases, such as Elasticsearch deviate
+from the traditional rows of relational databases and store data in a columnar format.
 
 
