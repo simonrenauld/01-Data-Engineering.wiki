@@ -29,7 +29,7 @@ from the traditional rows of relational databases and store data in a columnar f
 ## Data Processing engines
 
 Data processing engines allow to transform data whether it is in batches
-or streams. These engines allow the parallel execution of transformation tasks. One of the
+or streams. These engines allow the **parallel execution of transformation tasks**. One of the
 most popular engine is Apache Spark. Apache Spark allows to write transformations in Python, Java, and Scala.
 
 Other popular process engines include Apache Storm, which utilizes spouts to read
