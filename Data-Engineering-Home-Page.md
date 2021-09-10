@@ -38,3 +38,9 @@ pipeline. Apache Flink and Samza are more modern stream and batch processing
 frameworks that allow to process unbounded streams. An **unbounded stream** is data
 that comes in with no known end. Flink and Samza can be used with Apache Kafka.
 
+
+## 1.3. Data Pipelines Framework
+
+
+
+
