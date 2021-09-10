@@ -1,4 +1,4 @@
-# Why Data Engineering? 
+# 1. Why Data Engineering? 
 
 Data engineering is the development, operation, and maintenance of data
 infrastructure, either on-premises or in the cloud (or hybrid or multi-cloud),
@@ -15,7 +15,7 @@ enterprise. The flow of data and the ease of the access becomes nearly as import
 
 _Any time scientists disagree, it’s because we have insufficient data. Then we can agree on what kind of data to get; we get the data; and the data solves the problem. Either I’m right, or you’re right, or we’re both wrong. And we move on. Neil deGrasse Tysong_
 
-## Databases
+## 1.1. Databases
 
 **Most production systems,** data will be stored in relational databases. Most proprietary
 solutions will use either Oracle or Microsoft SQL Server, while open source solutions
@@ -26,7 +26,7 @@ BigQuery, Apache Cassandra, and other NoSQL databases, such as Elasticsearch dev
 from the traditional rows of relational databases and store data in a columnar format.
 
 
-## Data Processing engines
+## 1.2. Data Processing engines
 
 Data processing engines allow to transform data whether it is in batches
 or streams. These engines allow the **parallel execution of transformation tasks**. One of the
