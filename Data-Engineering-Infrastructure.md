@@ -1,1 +1,1 @@
-install and configure
+1. # Installing and configuring 
