@@ -38,9 +38,9 @@ that comes in with no known end. Flink and Samza can be used with Apache Kafka.
 ## 1.3. Data Pipelines Framework and Management Platforms
 
 Python Based tools: 
-Apache Airflow
-Apache Nifi
-Luigi
+* Apache Airflow
+* Apache Nifi
+* Luigi
 
 
 
