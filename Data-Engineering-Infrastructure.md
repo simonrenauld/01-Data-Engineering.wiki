@@ -1,1 +1,1 @@
-1. # Installing and configuring 
+## 1. Installing and configuring 
