@@ -1,9 +1,5 @@
 # 1. Why Data Engineering? 
 
-Data engineering is the development, operation, and maintenance of data
-infrastructure, either on-premises or in the cloud (or hybrid or multi-cloud),
-comprising databases and pipelines to extract, transform, and load data.
- 
 Today, Companies and organizations are powered by data. We take information in, analyze it,
 manipulate it, and create more as output. All application creates data, whether it is log messages,
 metrics, user activity, outgoing messages, geolocations, data has a
